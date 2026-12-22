@@ -1,0 +1,14 @@
+{
+  "name": "dimod-unpackanger",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Extract public Dimod Warp projects as Scratch SB3 files",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
